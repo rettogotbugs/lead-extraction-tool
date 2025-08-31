@@ -37,7 +37,7 @@ A powerful Python application for extracting structured data from unstructured t
 1. **Clone or download the project**:
    ```bash
    # If you have git
-   git clone <your-repo-url>
+   git clone <https://github.com/rettogotbugs/lead-extraction-tool>
    cd lead_extraction_tool
 
    # Or download and extract the ZIP file
@@ -339,4 +339,4 @@ If you encounter any issues or have questions:
 
 **Happy Extracting! 🎉**
 
-Made with ❤️ using Python and Streamlit
+Made with ❤️ using Python and Streamlit by Anshunav
